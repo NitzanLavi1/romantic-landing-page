@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>💌 You're Invited</title>
+    <meta name="description" content="A romantic invitation just for you." />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Sacramento&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- Animated Mesh Gradient Background -->
+    <div class="mesh-bg"></div>
+
+    <!-- Floating Glass Hearts -->
+    <div id="hearts-container" class="hearts-container"></div>
+
+    <!-- Sparkle Canvas (for reveal) -->
+    <canvas id="sparkle-canvas"></canvas>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="hero" class="hero">
+        <div class="glass-card">
+            <h1 class="hero-title">You Have a Special Invitation</h1>
+            <p class="hero-subtitle">something sweet is waiting for you…</p>
+            <button id="open-btn" class="cta-btn" aria-label="Open your invitation">
+                <span class="btn-text">Open Your Invitation</span>
+                <span class="btn-glow"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- ===== REVEAL SECTION ===== -->
+    <section id="reveal" class="reveal hidden">
+        <div class="reveal-inner">
+            <h2 class="reveal-title">Just For You 💕</h2>
+            <p class="reveal-sub">here's something that'll make you smile</p>
+
+            <!-- 3D Gold-Bezel Heart Frame -->
+            <div class="heart-frame-wrapper">
+                <div class="heart-frame">
+                    <div class="heart-clip">
+                        <div class="reveal-text">
+                            <span class="reveal-text-inner">climbing with nitzi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="reveal-caption">my little adventurer 🐾</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
