@@ -375,11 +375,9 @@ body {
 
 .reveal-text {
   position: absolute;
-  inset: 8px;
-  width: calc(100% - 16px);
-  height: calc(100% - 16px);
-  clip-path: path('M182 38 C228 -8, 332 28, 332 100 C332 176, 246 254, 182 312 C118 254, 48 176, 48 100 C48 28, 136 -8, 182 38Z'
-    );
+  inset: 0;
+  width: 100%;
+  height: 100%;
   z-index: 1;
   display: flex;
   align-items: center;
@@ -393,7 +391,7 @@ body {
   color: var(--cream-white);
   text-shadow: 0 2px 12px rgba(255, 0, 127, 0.4);
   text-align: center;
-  padding: 1rem;
+  padding: 2rem 3rem;
   line-height: 1.4;
 }
 
